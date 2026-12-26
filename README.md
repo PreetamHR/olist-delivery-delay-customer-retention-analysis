@@ -121,4 +121,4 @@ The SQL scripts, documentation and screenshots in this repository are under the 
 **Preetham H R** - MBA (Business Analytics), Amity University Online.
 Interested in business analysis, data analytics and healthcare/business problem solving.
 
-LinkedIn: *add your profile link here* · The full academic report is available on request.
+LinkedIn: (https://www.linkedin.com/in/preetham-h-r-b184862b7) · The full academic report is available on request.
